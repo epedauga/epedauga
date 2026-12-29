@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <sub>PORTFOLIO PROFESIONAL</sub>
@@ -9,7 +10,7 @@
 Creative Operations · Project Management
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/epedauga/)
-[![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)]([https://github.com/epedauga](https://github.com/epedauga?tab=repositories))
+[![Repositorios](https://img.shields.io/badge/Repositorios-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/epedauga?tab=repositories)
 
 </div>
 
@@ -21,15 +22,11 @@ Combino mi experiencia en gestión de proyectos y coordinación de equipos creat
 
 ## 01 / Proyectos seleccionados
 
-**Automatización e inteligencia artificial**
+<sub>AUTOMATIZACIÓN E INTELIGENCIA ARTIFICIAL</sub>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 01 · NEXORA
 
-<sub>SISTEMAS MULTIAGENTE</sub>
-
-### NEXORA
+**Sistemas multiagente**
 
 Sistema de automatización multiagente aplicado al sector AgroTech, con arquitectura Manager–Worker y evaluación automatizada de calidad.
 
@@ -37,12 +34,11 @@ Sistema de automatización multiagente aplicado al sector AgroTech, con arquitec
 
 **[Explorar proyecto ↗](https://github.com/epedauga/nexora-ai)**
 
-</td>
-<td width="50%" valign="top">
+---
 
-<sub>AUTOMATIZACIÓN EMPRESARIAL</sub>
+### 02 · LeadFlow AI
 
-### LeadFlow AI
+**Automatización empresarial**
 
 Automatización inteligente de consultas inmobiliarias, clasificación de leads e integración de herramientas de gestión.
 
@@ -50,49 +46,33 @@ Automatización inteligente de consultas inmobiliarias, clasificación de leads 
 
 **[Explorar proyecto ↗](https://github.com/epedauga/leadflow-ai)**
 
-</td>
-</tr>
-</table>
+---
 
-**Desarrollo y experimentación**
+<sub>DESARROLLO Y EXPERIMENTACIÓN</sub>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Hybrid Habits
+**[Hybrid Habits ↗](https://github.com/epedauga/hybrid-habits)**
 
 Aplicación web móvil para la gestión de hábitos personales, entrenamientos y descanso.
 
 `HTML` `CSS` `JavaScript`
 
-[Ver repositorio ↗](https://github.com/epedauga/hybrid-habits)
-
-</td>
-<td width="50%" valign="top">
-
-### Blog de viajes
+**[Blog de viajes ↗](https://github.com/epedauga/blog_de_viajes)**
 
 Aplicación web desarrollada durante mi formación en programación con Python.
 
 `Python` `Django`
 
-[Ver repositorio ↗](https://github.com/epedauga/blog_de_viajes)
-
-</td>
-</tr>
-</table>
-
 ---
 
 ## 02 / Áreas de enfoque
 
-| Automatización e IA | Operaciones e integración |
-| :--- | :--- |
-| Workflow Automation | Business Process Integration |
-| AI Agents & Multi-Agent Systems | API Integration |
-| Retrieval-Augmented Generation (RAG) | Process Optimization |
-| Human-in-the-Loop & AI-as-a-Judge | Creative Operations |
+**Automatización e inteligencia artificial**
+
+Workflow Automation · AI Agents & Multi-Agent Systems · Retrieval-Augmented Generation (RAG) · Human-in-the-Loop · AI-as-a-Judge
+
+**Operaciones e integración**
+
+Business Process Integration · API Integration · Process Optimization · Creative Operations
 
 ---
 
@@ -100,24 +80,24 @@ Aplicación web desarrollada durante mi formación en programación con Python.
 
 **Automatización e inteligencia artificial**
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Cohere](https://img.shields.io/badge/Cohere-39594D?style=flat-square)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-30363D?style=flat-square&logo=n8n&logoColor=white)
+![Cohere](https://img.shields.io/badge/Cohere-30363D?style=flat-square)
+![Groq](https://img.shields.io/badge/Groq-30363D?style=flat-square)
 
 **Desarrollo y programación**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-30363D?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-30363D?style=flat-square&logo=django&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-30363D?style=flat-square&logo=javascript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-30363D?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-30363D?style=flat-square&logo=css3&logoColor=white)
 
 **Operaciones, integraciones y colaboración**
 
-![Airtable](https://img.shields.io/badge/Airtable-18BFFF?style=flat-square&logo=airtable&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
-![Asana](https://img.shields.io/badge/Asana-F06A6A?style=flat-square&logo=asana&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Airtable](https://img.shields.io/badge/Airtable-30363D?style=flat-square&logo=airtable&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-30363D?style=flat-square&logo=notion&logoColor=white)
+![Asana](https://img.shields.io/badge/Asana-30363D?style=flat-square&logo=asana&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white)
 
 <sub>Tecnologías utilizadas en proyectos académicos, profesionales y de experimentación, con distintos niveles de experiencia.</sub>
 
@@ -125,7 +105,9 @@ Aplicación web desarrollada durante mi formación en programación con Python.
 
 ## 04 / Trayectoria y evolución profesional
 
-**15+ años de experiencia** en producción y postproducción audiovisual, gestión de proyectos y coordinación de equipos internacionales.
+### 15+ años de experiencia
+
+En producción y postproducción audiovisual, gestión de proyectos y coordinación de equipos internacionales.
 
 Actualmente, oriento mi desarrollo profesional hacia la automatización de procesos, la integración de sistemas y la aplicación de inteligencia artificial en operaciones empresariales.
 
