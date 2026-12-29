@@ -85,7 +85,7 @@ Aplicación web desarrollada durante mi formación en programación con Python.
 
 ---
 
-## 02 — Áreas de enfoque
+## 02 / Áreas de enfoque
 
 | Automatización e IA | Operaciones e integración |
 | :--- | :--- |
@@ -96,7 +96,7 @@ Aplicación web desarrollada durante mi formación en programación con Python.
 
 ---
 
-## 03 — Stack tecnológico
+## 03 / Stack tecnológico
 
 **Automatización e inteligencia artificial**
 
@@ -123,7 +123,7 @@ Aplicación web desarrollada durante mi formación en programación con Python.
 
 ---
 
-## 04 — Trayectoria y evolución profesional
+## 04 / Trayectoria y evolución profesional
 
 **15+ años de experiencia** en producción y postproducción audiovisual, gestión de proyectos y coordinación de equipos internacionales.
 
