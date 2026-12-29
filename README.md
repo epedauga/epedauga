@@ -2,7 +2,7 @@
 
 ### AI Automation & Workflow Integration | Creative Operations
 
-Combino mi experiencia en gestión de proyectos y coordinación de equipos creativos internacionales con mi formación en inteligencia artificial y automatización para diseñar flujos de trabajo que simplifiquen procesos, integren herramientas y faciliten la gestión de operaciones empresariales.
+Combino mi experiencia en gestión de proyectos y coordinación de equipos creativos con mi formación en inteligencia artificial y automatización para diseñar flujos de trabajo que simplifiquen procesos, integren herramientas y faciliten la gestión de operaciones empresariales.
 
 **Objetivo profesional:** AI Automation Specialist, con foco en Workflow Automation & Business Process Integration y diferencial en Creative Operations.
 
