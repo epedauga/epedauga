@@ -103,10 +103,8 @@ Las herramientas están agrupadas por **contexto de uso**, no por un nivel de do
 
 ---
 
-## Mi recorrido
-
 <details open>
-<summary><strong>Mi camino profesional</strong></summary>
+<summary><strong>Mi recorrido</strong></summary>
 
 | Etapa | Recorrido |
 | :--- | :--- |
