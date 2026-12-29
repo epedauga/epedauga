@@ -105,7 +105,7 @@ Las herramientas están agrupadas por **contexto de uso**, no por un nivel de do
 
 <details open>
 <summary><strong>Mi recorrido</strong></summary>
-
+&nbsp;
 | Etapa | Recorrido |
 | :--- | :--- |
 | **Experiencia** | Más de 15 años en producción y postproducción audiovisual, gestión de proyectos y coordinación de equipos creativos internacionales. |
