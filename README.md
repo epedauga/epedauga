@@ -1,23 +1,23 @@
 <!-- C03 · Edgar Pedauga · Portfolio GitHub -->
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v21/hero-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/v21/hero-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v21/hero-dark-desktop.svg">
-  <img src="assets/v21/hero-light-desktop.svg" width="100%" alt="Portfolio profesional de Edgar Pedauga. AI Automation & Workflow Integration. Creative Operations y Project Management.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/hero-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-desktop.svg">
+  <img src="assets/hero-light-desktop.svg" width="100%" alt="Portfolio profesional de Edgar Pedauga. AI Automation & Workflow Integration. Creative Operations y Project Management.">
 </picture>
 
 <br>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/epedauga/" title="LinkedIn: contacto profesional"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v21/linkedin-dark.svg">
-  <img src="assets/v21/linkedin-light.svg" width="154" alt="LinkedIn: contacto profesional">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg">
+  <img src="assets/linkedin-light.svg" width="154" alt="LinkedIn: contacto profesional">
 </picture></a>
   &nbsp;&nbsp;
   <a href="https://github.com/epedauga?tab=repositories" title="GitHub: explorar repositorios"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v21/github-dark.svg">
-  <img src="assets/v21/github-light.svg" width="154" alt="GitHub: explorar repositorios">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg">
+  <img src="assets/github-light.svg" width="154" alt="GitHub: explorar repositorios">
 </picture></a>
 </p>
 
@@ -29,10 +29,10 @@ Combino mi experiencia en gestión de proyectos y coordinación de equipos creat
 
 <a href="https://github.com/epedauga/nexora-ai" title="NEXORA: repositorio técnico del proyecto">
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v21/nexora-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/v21/nexora-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v21/nexora-dark-desktop.svg">
-  <img src="assets/v21/nexora-light-desktop.svg" width="100%" alt="NEXORA. Proyecto principal: automatización multiagente para AgroTech, desarrollado en n8n con RAG y sistemas de agentes.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/nexora-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/nexora-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/nexora-dark-desktop.svg">
+  <img src="assets/nexora-light-desktop.svg" width="100%" alt="NEXORA. Proyecto principal: automatización multiagente para AgroTech, desarrollado en n8n con RAG y sistemas de agentes.">
 </picture>
 </a>
 
@@ -40,10 +40,10 @@ Combino mi experiencia en gestión de proyectos y coordinación de equipos creat
 
 <a href="https://github.com/epedauga/leadflow-ai" title="LeadFlow AI: repositorio técnico del proyecto">
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/v21/leadflow-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/v21/leadflow-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v21/leadflow-dark-desktop.svg">
-  <img src="assets/v21/leadflow-light-desktop.svg" width="100%" alt="LeadFlow AI. Proyecto destacado de automatización comercial y clasificación de consultas inmobiliarias con n8n, Airtable y Cohere.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/leadflow-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets1/leadflow-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/leadflow-dark-desktop.svg">
+  <img src="assets/leadflow-light-desktop.svg" width="100%" alt="LeadFlow AI. Proyecto destacado de automatización comercial y clasificación de consultas inmobiliarias con n8n, Airtable y Cohere.">
 </picture>
 </a>
 
