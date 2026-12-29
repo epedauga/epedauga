@@ -105,10 +105,10 @@ Las herramientas están agrupadas por **contexto de uso**, no por un nivel de do
 
 ---
 
-## Mi recorrido
+## Trayectoria profesional
 
 <details open>
-<summary><strong>De las operaciones a la automatización</strong></summary>
+<summary><strong>Experiencia y formación</strong></summary>
 
 <br>
 
