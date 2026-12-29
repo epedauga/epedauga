@@ -19,7 +19,7 @@ Combino mi experiencia en gestión de proyectos y coordinación de equipos creat
 
 ---
 
-## 01 — Proyectos seleccionados
+## 01 / Proyectos seleccionados
 
 **Automatización e inteligencia artificial**
 
