@@ -12,8 +12,6 @@
   <sub>Creative Operations · Project Management</sub>
 </p>
 
----
-
 Combino mi experiencia en gestión de proyectos y coordinación de equipos creativos con mi formación en inteligencia artificial y automatización para diseñar flujos de trabajo que simplifiquen procesos, integren herramientas y faciliten la gestión de operaciones empresariales.
 
 ## Trabajo seleccionado
@@ -105,9 +103,7 @@ Las herramientas están agrupadas por **contexto de uso**, no por un nivel de do
 
 ---
 
-## Mi recorrido
-
-<details open>
+## <details open>
 <summary><strong>Mi camino profesional</strong></summary>
 
 | Etapa | Recorrido |
