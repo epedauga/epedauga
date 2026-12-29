@@ -7,22 +7,6 @@
   <img src="assets/v20/hero-light-desktop.svg" width="100%" alt="Edgar Pedauga. Portfolio profesional. AI Automation y Workflow Integration.">
 </picture>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/epedauga/" title="Conectar en LinkedIn"><picture>
-  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/v20/social-linkedin-dark-mobile.svg">
-  <source media="(max-width: 650px)" srcset="assets/v20/social-linkedin-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v20/social-linkedin-dark-desktop.svg">
-  <img src="assets/v20/social-linkedin-light-desktop.svg" height="64" alt="LinkedIn: perfil profesional">
-</picture></a>
-  &nbsp;
-  <a href="https://github.com/epedauga?tab=repositories" title="Explorar repositorios"><picture>
-  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/v20/social-github-dark-mobile.svg">
-  <source media="(max-width: 650px)" srcset="assets/v20/social-github-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/v20/social-github-dark-desktop.svg">
-  <img src="assets/v20/social-github-light-desktop.svg" height="64" alt="GitHub: repositorios">
-</picture></a>
-</p>
-
 Combino mi experiencia en gestión de proyectos y coordinación de equipos creativos con mi formación en inteligencia artificial y automatización para diseñar flujos de trabajo que simplifiquen procesos, integren herramientas y faciliten la gestión de operaciones empresariales.
 
 ## Trabajo seleccionado
@@ -83,7 +67,17 @@ Proyectos académicos de automatización, arquitectura e integración de sistema
 ---
 
 <p align="center">
-  <strong>Personas. Procesos. Tecnología.</strong><br>
-  ¿Te interesa conversar sobre automatización, procesos u operaciones creativas?<br>
-  <strong><a href="https://www.linkedin.com/in/epedauga/">Conectemos en LinkedIn</a></strong>
+  <a href="https://www.linkedin.com/in/epedauga/" title="Conectar en LinkedIn"><picture>
+  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/v20/social-linkedin-dark-mobile.svg">
+  <source media="(max-width: 650px)" srcset="assets/v20/social-linkedin-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v20/social-linkedin-dark-desktop.svg">
+  <img src="assets/v20/social-linkedin-light-desktop.svg" height="64" alt="LinkedIn: perfil profesional">
+</picture></a>
+  &nbsp;
+  <a href="https://github.com/epedauga?tab=repositories" title="Explorar repositorios"><picture>
+  <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/v20/social-github-dark-mobile.svg">
+  <source media="(max-width: 650px)" srcset="assets/v20/social-github-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v20/social-github-dark-desktop.svg">
+  <img src="assets/v20/social-github-light-desktop.svg" height="64" alt="GitHub: repositorios">
+</picture></a>
 </p>
