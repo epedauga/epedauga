@@ -50,14 +50,23 @@ Combino mi experiencia en gestión de proyectos y coordinación de equipos creat
 
 <sub>DESARROLLO WEB · NIVEL INICIAL</sub>
 
-**[Hybrid Habits](https://github.com/epedauga/hybrid-habits)**  
-Aplicación web móvil para organizar entrenamientos, descanso y hábitos personales.  
-`HTML` · `CSS` · `JavaScript`
+<a href="https://github.com/epedauga/hybrid-habits" title="Abrir el repositorio Hybrid Habits">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hybrid-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/hybrid-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hybrid-dark-desktop.svg">
+  <img src="assets/hybrid-light-desktop.svg" width="100%" alt="Hybrid Habits. Aplicación web móvil para organizar entrenamientos, descanso y hábitos personales. HTML, CSS y JavaScript. Abrir repositorio.">
+</picture>
+</a>
 
-**[Blog de viajes](https://github.com/epedauga/blog_de_viajes)**  
-Proyecto formativo desarrollado con Python y Django.  
-`Python` · `Django`
-
+<a href="https://github.com/epedauga/blog_de_viajes" title="Abrir el repositorio Blog de viajes">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/blog-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/blog-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/blog-dark-desktop.svg">
+  <img src="assets/blog-light-desktop.svg" width="100%" alt="Blog de viajes. Proyecto formativo de desarrollo web con Python y Django. Abrir repositorio.">
+</picture>
+</a>
 ---
 
 ## Herramientas y experiencia
@@ -98,14 +107,16 @@ Las herramientas están agrupadas por **contexto de uso**, no por un nivel de do
 
 ## Mi recorrido
 
-**Experiencia · Gestión de operaciones creativas**  
-Más de 15 años en producción y postproducción audiovisual, gestión de proyectos y coordinación de equipos creativos internacionales.
+<details open>
+<summary><strong>Mi camino profesional</strong></summary>
 
-**Transición · Automatización de procesos**  
-Aplicación de esa experiencia al diseño de flujos, la integración de herramientas y la resolución de problemas operativos.
+| Etapa | Recorrido |
+| :--- | :--- |
+| **Experiencia** | Más de 15 años en producción y postproducción audiovisual, gestión de proyectos y coordinación de equipos creativos internacionales. |
+| **Evolución** | Aplicación de la experiencia operativa al diseño de flujos, la integración de herramientas y la automatización de procesos. |
+| **Formación actual** | Diplomatura en Inteligencia Artificial — Coderhouse. Desarrollo web en nivel inicial. |
 
-**Formación actual · Inteligencia artificial**  
-Diplomatura en Inteligencia Artificial — Coderhouse. Desarrollo web en nivel inicial.
+</details>
 
 ---
 
@@ -119,7 +130,7 @@ Diplomatura en Inteligencia Artificial — Coderhouse. Desarrollo web en nivel i
   &nbsp;&nbsp;
   <a href="https://github.com/epedauga?tab=repositories" title="GitHub: repositorios"><picture>
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/github-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="assets2/github-light-mobile.svg">
+    <source media="(max-width: 600px)" srcset="assets/github-light-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg">
     <img src="assets/github-light.svg" height="60" alt="GitHub: todos mis repositorios">
   </picture></a>
