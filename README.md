@@ -1,73 +1,70 @@
-
 # Edgar Pedauga
 
 ### AI Automation & Workflow Integration
 
-AI Agents · Business Process Automation · Creative Operations
+`Personas` · `Procesos` · `Tecnología`
 
 Combino mi experiencia en gestión de proyectos y coordinación de equipos creativos con mi formación en inteligencia artificial y automatización para diseñar flujos de trabajo que simplifiquen procesos, integren herramientas y faciliten la gestión de operaciones empresariales.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_profesional-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/epedauga/)
+[LinkedIn ↗](https://www.linkedin.com/in/epedauga/)
 
 ---
 
-## Featured Projects
+## 01 / Proyectos seleccionados
 
-| Proyecto | Descripción | Tecnologías |
-| :--- | :--- | :--- |
-| **[NEXORA](https://github.com/epedauga/nexora-ai)** | Sistema de automatización multiagente aplicado al sector AgroTech. | n8n · RAG · AI Agents |
-| **[LeadFlow AI](https://github.com/epedauga/leadflow-ai)** | Automatización de consultas inmobiliarias y gestión de leads. | n8n · Airtable · Cohere |
-| **[Hybrid Habits](https://github.com/epedauga/hybrid-habits)** | Aplicación web móvil para la gestión de hábitos y entrenamientos. | HTML · CSS · JavaScript |
-| **[Blog de viajes](https://github.com/epedauga/blog_de_viajes)** | Aplicación web desarrollada durante mi formación en Python. | Python · Django |
+### [NEXORA ↗](https://github.com/epedauga/nexora-ai)
 
----
+Sistema de automatización multiagente aplicado al sector AgroTech, con arquitectura Manager–Worker y evaluación automatizada de calidad.
 
-## Areas of Focus
+`n8n` `RAG` `AI Agents` `AI-as-a-Judge`
 
-- AI Automation & Workflow Automation
-- Business Process Integration
-- AI Agents & Multi-Agent Systems
-- Retrieval-Augmented Generation (RAG)
-- Human-in-the-Loop & AI-as-a-Judge
-- Creative Operations & Project Management
+### [LeadFlow AI ↗](https://github.com/epedauga/leadflow-ai)
 
-## Tech Stack
+Automatización inteligente de consultas inmobiliarias, clasificación de leads e integración de herramientas de gestión.
 
-**Automation & AI**
+`n8n` `Airtable` `Cohere` `Human-in-the-Loop`
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Cohere](https://img.shields.io/badge/Cohere-39594D?style=flat-square)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
+### [Hybrid Habits ↗](https://github.com/epedauga/hybrid-habits)
 
-**Development**
+Aplicación web móvil para la gestión de hábitos personales, entrenamientos y descanso.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+`HTML` `CSS` `JavaScript`
 
-**Operations & Integration**
+### [Blog de viajes ↗](https://github.com/epedauga/blog_de_viajes)
 
-![Airtable](https://img.shields.io/badge/Airtable-18BFFF?style=flat-square&logo=airtable&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
-![Asana](https://img.shields.io/badge/Asana-F06A6A?style=flat-square&logo=asana&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+Aplicación web desarrollada durante mi formación en programación con Python.
 
-## Professional Background
-
-Más de 15 años de experiencia en producción y postproducción audiovisual, gestión de proyectos y coordinación de equipos distribuidos internacionalmente.
-
-Actualmente, integro esa experiencia con el desarrollo de soluciones de automatización e inteligencia artificial orientadas a la optimización de procesos empresariales.
-
-## Currently Learning
-
-Diplomatura en Inteligencia Artificial — Coderhouse.
-
-Profundizando conocimientos en AI Engineering, AI Agents, automatización avanzada e integración de sistemas.
+`Python` `Django`
 
 ---
 
-**Connecting people, processes and technology.**
+## 02 / Competencias
 
-[LinkedIn](https://www.linkedin.com/in/epedauga/) · [GitHub](https://github.com/epedauga)
+- Automatización de procesos empresariales.
+- Integración de sistemas y APIs.
+- Agentes de inteligencia artificial y sistemas multiagente.
+- Retrieval-Augmented Generation (RAG).
+- Gestión de proyectos y optimización de procesos.
+- Creative Operations.
+
+## 03 / Tecnologías
+
+| Área | Herramientas |
+| :--- | :--- |
+| Automatización e IA | `n8n` `Cohere` `Groq` |
+| Desarrollo | `Python` `Django` `JavaScript` `HTML` `CSS` |
+| Integraciones y datos | `Airtable` `Notion` |
+| Gestión de proyectos | `Asana` |
+| Control de versiones | `GitHub` |
+
+## 04 / Trayectoria profesional
+
+Más de 15 años de experiencia en producción y postproducción audiovisual, gestión de proyectos y coordinación de equipos internacionales.
+
+Actualmente, integro esa trayectoria con mi formación en inteligencia artificial y automatización, orientando mi desarrollo profesional hacia la integración de tecnologías y la optimización de operaciones empresariales.
+
+**Formación actual:** Diplomatura en Inteligencia Artificial — Coderhouse.
+
+---
+
+<sub>Personas · Procesos · Tecnología</sub>
