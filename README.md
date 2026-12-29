@@ -1,96 +1,126 @@
+<div align="center">
 
-<h1 align="center">Edgar Pedauga</h1>
+<sub>PORTFOLIO PROFESIONAL</sub>
 
-<p align="center">
-  <strong>AI Automation & Workflow Integration</strong><br>
-  <sub>Creative Operations · Project Management · Automatización de procesos</sub>
-</p>
+<h1>Edgar Pedauga</h1>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/epedauga/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/epedauga?tab=repositories">Repositorios</a>
-</p>
+<strong>AI Automation & Workflow Integration</strong>
+
+<p>Creative Operations · Project Management</p>
+
+<a href="https://www.linkedin.com/in/epedauga/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+<a href="https://github.com/epedauga?tab=repositories"><img alt="Repositorios en GitHub" src="https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white"></a>
+
+</div>
 
 ---
 
 Combino mi experiencia en gestión de proyectos y coordinación de equipos creativos con mi formación en inteligencia artificial y automatización para diseñar flujos de trabajo que simplifiquen procesos, integren herramientas y faciliten la gestión de operaciones empresariales.
 
-## 01 / Proyectos destacados
+---
+
+## 01 / Proyectos seleccionados
+
+Soluciones de automatización e inteligencia artificial, acompañadas por proyectos de desarrollo web.
 
 <table>
 <tr>
 <td>
 
-<sub>PROYECTO PRINCIPAL · AUTOMATIZACIÓN AVANZADA</sub>
+<sub>01 · PROYECTO PRINCIPAL / AUTOMATIZACIÓN AVANZADA</sub>
 
 <h2><a href="https://github.com/epedauga/nexora-ai">NEXORA</a></h2>
 
 <p><strong>Sistema de automatización multiagente para el sector AgroTech.</strong></p>
 
-<p>Arquitectura Manager–Worker, recuperación de información mediante RAG y evaluación de calidad con AI-as-a-Judge. El repositorio reúne los workflows y la documentación técnica del proyecto académico.</p>
+<p>Proyecto académico basado en una arquitectura Manager–Worker, recuperación de información mediante RAG y evaluación de calidad con AI-as-a-Judge.</p>
 
-<p><code>n8n</code> · <code>RAG</code> · <code>AI Agents</code> · <code>AI-as-a-Judge</code></p>
+<p><code>n8n</code> &nbsp; <code>RAG</code> &nbsp; <code>AI Agents</code> &nbsp; <code>AI-as-a-Judge</code></p>
 
-<p><strong><a href="https://github.com/epedauga/nexora-ai">Ver arquitectura, workflows y documentación</a></strong></p>
+<p><a href="https://github.com/epedauga/nexora-ai"><strong>Ver proyecto y documentación técnica</strong></a></p>
 
 </td>
 </tr>
 </table>
 
-<sub>AUTOMATIZACIÓN COMERCIAL · PROYECTO ACADÉMICO</sub>
+<table>
+<tr>
+<td>
 
-### [LeadFlow AI](https://github.com/epedauga/leadflow-ai)
+<sub>02 · AUTOMATIZACIÓN DE PROCESOS COMERCIALES</sub>
 
-**Automatización de consultas inmobiliarias y gestión de leads.**
+<h3><a href="https://github.com/epedauga/leadflow-ai">LeadFlow AI</a></h3>
 
-Flujo de clasificación de consultas e integración de herramientas de trabajo, con instancias de intervención humana.
+<p><strong>Gestión inteligente de consultas inmobiliarias y clasificación de leads.</strong></p>
 
-`n8n` · `Airtable` · `Cohere` · `Human-in-the-Loop`
+<p>Automatización de flujos de trabajo con integración de herramientas y puntos de supervisión humana.</p>
 
-[Ver implementación de LeadFlow AI](https://github.com/epedauga/leadflow-ai)
+<p><code>n8n</code> &nbsp; <code>Airtable</code> &nbsp; <code>Cohere</code> &nbsp; <code>Human-in-the-Loop</code></p>
 
-### Otros proyectos
+<p><a href="https://github.com/epedauga/leadflow-ai">Ver proyecto</a></p>
 
-- **[Hybrid Habits](https://github.com/epedauga/hybrid-habits)** — Aplicación web móvil para organizar hábitos, entrenamientos y descanso. `HTML` · `CSS` · `JavaScript`
-- **[Blog de viajes](https://github.com/epedauga/blog_de_viajes)** — Desarrollo web realizado durante mi formación en programación. `Python` · `Django`
+</td>
+</tr>
+</table>
+
+### Desarrollo y experimentación
+
+**[Hybrid Habits](https://github.com/epedauga/hybrid-habits)**  
+Aplicación web móvil para organizar hábitos personales, entrenamientos y descanso.  
+`HTML` · `CSS` · `JavaScript`
+
+**[Blog de viajes](https://github.com/epedauga/blog_de_viajes)**  
+Aplicación web desarrollada durante mi formación en programación.  
+`Python` · `Django`
 
 ---
 
 ## 02 / Áreas de enfoque
 
 **Automatización e inteligencia artificial**  
-Workflow Automation · AI Agents · RAG · Evaluación de calidad
+Workflow Automation · AI Agents · Sistemas multiagente · RAG · Evaluación de calidad
 
 **Operaciones e integración**  
 Integración de APIs · Optimización de procesos · Creative Operations · Gestión de proyectos
 
+---
+
 ## 03 / Herramientas y tecnologías
 
 **Automatización e IA**  
-`n8n` · `Cohere` · `Groq`
+![n8n](https://img.shields.io/badge/n8n-C94365?style=flat-square&logo=n8n&logoColor=white)
+![Cohere](https://img.shields.io/badge/Cohere-39594D?style=flat-square)
+![Groq](https://img.shields.io/badge/Groq-30363D?style=flat-square)
 
 **Desarrollo**  
-`Python` · `Django` · `JavaScript` · `HTML` · `CSS`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-1B5942?style=flat-square&logo=django&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-30363D?style=flat-square&logo=javascript&logoColor=white)
 
 **Integraciones y gestión**  
-`Airtable` · `Notion` · `Asana` · `GitHub`
+![Airtable](https://img.shields.io/badge/Airtable-246F96?style=flat-square&logo=airtable&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-30363D?style=flat-square&logo=notion&logoColor=white)
+![Asana](https://img.shields.io/badge/Asana-30363D?style=flat-square&logo=asana&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white)
 
-<sub>Experiencia aplicada en proyectos, trabajo profesional y formación; los niveles de dominio varían según la herramienta.</sub>
+<sub>Herramientas utilizadas en distintos contextos de trabajo y formación. El nivel de experiencia varía según la tecnología.</sub>
 
 ---
 
-## 04 / Trayectoria profesional
+## 04 / Trayectoria y evolución profesional
 
 **Más de 15 años de experiencia** en producción y postproducción audiovisual, gestión de proyectos y coordinación de equipos creativos internacionales.
 
-Actualmente, enfoco mi desarrollo profesional en automatización de procesos, integración de sistemas y aplicaciones de inteligencia artificial orientadas a operaciones empresariales.
+Actualmente, oriento mi desarrollo profesional hacia la automatización de procesos, la integración de sistemas y la aplicación de inteligencia artificial a operaciones empresariales.
 
 **Formación en curso:** Diplomatura en Inteligencia Artificial — Coderhouse.
 
 ---
 
-<p align="center">
-  <strong>Personas. Procesos. Tecnología.</strong><br>
-  <a href="https://www.linkedin.com/in/epedauga/">Contacto profesional</a>
-</p>
+<div align="center">
+
+<strong>Personas. Procesos. Tecnología.</strong>
+
+<p><a href="https://www.linkedin.com/in/epedauga/">Conectemos en LinkedIn</a></p>
+
+</div>
