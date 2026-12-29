@@ -12,22 +12,6 @@
   <sub>Creative Operations · Project Management</sub>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/epedauga/" title="LinkedIn: contacto profesional"><picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/linkedin-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="assets/linkedin-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg">
-    <img src="assets/linkedin-light.svg" height="60" alt="LinkedIn: perfil profesional">
-  </picture></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/epedauga?tab=repositories" title="GitHub: repositorios"><picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/github-dark-mobile.svg">
-    <source media="(max-width: 600px)" srcset="assets2/github-light-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg">
-    <img src="assets/github-light.svg" height="60" alt="GitHub: todos mis repositorios">
-  </picture></a>
-</p>
-
 ---
 
 Combino mi experiencia en gestión de proyectos y coordinación de equipos creativos con mi formación en inteligencia artificial y automatización para diseñar flujos de trabajo que simplifiquen procesos, integren herramientas y faciliten la gestión de operaciones empresariales.
@@ -126,7 +110,17 @@ Diplomatura en Inteligencia Artificial — Coderhouse. Desarrollo web en nivel i
 ---
 
 <p align="center">
-  <strong>Personas. Procesos. Tecnología.</strong><br>
-  <sub>¿Te interesa conversar sobre automatización, procesos u operaciones creativas?</sub><br><br>
-  <a href="https://www.linkedin.com/in/epedauga/"><strong>Conectemos en LinkedIn</strong></a>
+  <a href="https://www.linkedin.com/in/epedauga/" title="LinkedIn: contacto profesional"><picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/linkedin-dark-mobile.svg">
+    <source media="(max-width: 600px)" srcset="assets/linkedin-light-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg">
+    <img src="assets/linkedin-light.svg" height="60" alt="LinkedIn: perfil profesional">
+  </picture></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/epedauga?tab=repositories" title="GitHub: repositorios"><picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/github-dark-mobile.svg">
+    <source media="(max-width: 600px)" srcset="assets2/github-light-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg">
+    <img src="assets/github-light.svg" height="60" alt="GitHub: todos mis repositorios">
+  </picture></a>
 </p>
