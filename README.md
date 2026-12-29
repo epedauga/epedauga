@@ -1,11 +1,10 @@
-
 <div align="center">
 
 <sub>PORTFOLIO PROFESIONAL</sub>
 
 # Edgar Pedauga
 
-### AI Automation & Workflow Integration
+**AI Automation & Workflow Integration**
 
 Creative Operations · Project Management
 
@@ -18,102 +17,69 @@ Creative Operations · Project Management
 
 Combino mi experiencia en gestión de proyectos y coordinación de equipos creativos con mi formación en inteligencia artificial y automatización para diseñar flujos de trabajo que simplifiquen procesos, integren herramientas y faciliten la gestión de operaciones empresariales.
 
----
-
 ## 01 / Proyectos seleccionados
 
-<sub>AUTOMATIZACIÓN E INTELIGENCIA ARTIFICIAL</sub>
+> <sub>PROYECTO PRINCIPAL · AUTOMATIZACIÓN AVANZADA</sub>
+>
+> ### NEXORA
+>
+> **Sistema de automatización multiagente para el sector AgroTech.**
+>
+> Arquitectura Manager–Worker con recuperación de información mediante RAG y evaluación de calidad con AI-as-a-Judge. El repositorio reúne los workflows y la documentación técnica del proyecto.
+>
+> `n8n` · `RAG` · `AI Agents` · `AI-as-a-Judge`
+>
+> **[Explorar NEXORA: arquitectura y workflows](https://github.com/epedauga/nexora-ai)**
 
-### 01 · NEXORA
+### 02 / LeadFlow AI
 
-**Sistemas multiagente**
+**Automatización de procesos comerciales**
 
-Sistema de automatización multiagente aplicado al sector AgroTech, con arquitectura Manager–Worker y evaluación automatizada de calidad.
+Flujo inteligente para la gestión de consultas inmobiliarias, clasificación de leads e integración de herramientas de trabajo.
 
-`n8n` `RAG` `AI Agents` `AI-as-a-Judge`
+`n8n` · `Airtable` · `Cohere` · `Human-in-the-Loop`
 
-**[Explorar proyecto ↗](https://github.com/epedauga/nexora-ai)**
+[Ver proyecto LeadFlow AI](https://github.com/epedauga/leadflow-ai)
 
----
+**Otros proyectos**
 
-### 02 · LeadFlow AI
-
-**Automatización empresarial**
-
-Automatización inteligente de consultas inmobiliarias, clasificación de leads e integración de herramientas de gestión.
-
-`n8n` `Airtable` `Cohere` `Human-in-the-Loop`
-
-**[Explorar proyecto ↗](https://github.com/epedauga/leadflow-ai)**
-
----
-
-<sub>DESARROLLO Y EXPERIMENTACIÓN</sub>
-
-**[Hybrid Habits ↗](https://github.com/epedauga/hybrid-habits)**
-
-Aplicación web móvil para la gestión de hábitos personales, entrenamientos y descanso.
-
-`HTML` `CSS` `JavaScript`
-
-**[Blog de viajes ↗](https://github.com/epedauga/blog_de_viajes)**
-
-Aplicación web desarrollada durante mi formación en programación con Python.
-
-`Python` `Django`
+- **[Hybrid Habits](https://github.com/epedauga/hybrid-habits)** — Aplicación web para organizar hábitos, entrenamientos y descanso. `HTML` · `CSS` · `JavaScript`
+- **[Blog de viajes](https://github.com/epedauga/blog_de_viajes)** — Aplicación desarrollada durante mi formación en Python. `Python` · `Django`
 
 ---
 
 ## 02 / Áreas de enfoque
 
-**Automatización e inteligencia artificial**
+**Automatización e inteligencia artificial**  
+Workflow Automation · AI Agents · RAG · Evaluación de calidad
 
-Workflow Automation · AI Agents & Multi-Agent Systems · Retrieval-Augmented Generation (RAG) · Human-in-the-Loop · AI-as-a-Judge
+**Operaciones e integración**  
+Integración de APIs · Optimización de procesos · Creative Operations · Gestión de proyectos
 
-**Operaciones e integración**
+## 03 / Herramientas y tecnologías
 
-Business Process Integration · API Integration · Process Optimization · Creative Operations
-
----
-
-## 03 / Stack tecnológico
-
-**Automatización e inteligencia artificial**
-
+**Automatización e IA**  
 ![n8n](https://img.shields.io/badge/n8n-30363D?style=flat-square&logo=n8n&logoColor=white)
 ![Cohere](https://img.shields.io/badge/Cohere-30363D?style=flat-square)
 ![Groq](https://img.shields.io/badge/Groq-30363D?style=flat-square)
 
-**Desarrollo y programación**
-
+**Desarrollo**  
 ![Python](https://img.shields.io/badge/Python-30363D?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-30363D?style=flat-square&logo=django&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-30363D?style=flat-square&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-30363D?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-30363D?style=flat-square&logo=css3&logoColor=white)
 
-**Operaciones, integraciones y colaboración**
+**Integraciones y gestión**  
+`Airtable` · `Notion` · `Asana` · `GitHub`
 
-![Airtable](https://img.shields.io/badge/Airtable-30363D?style=flat-square&logo=airtable&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-30363D?style=flat-square&logo=notion&logoColor=white)
-![Asana](https://img.shields.io/badge/Asana-30363D?style=flat-square&logo=asana&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white)
+<sub>Herramientas utilizadas en proyectos y formación, con distintos niveles de experiencia.</sub>
 
-<sub>Tecnologías utilizadas en proyectos académicos, profesionales y de experimentación, con distintos niveles de experiencia.</sub>
+## 04 / Experiencia y evolución profesional
 
----
+**Más de 15 años de experiencia** en producción y postproducción audiovisual, coordinación de equipos creativos internacionales y gestión de proyectos.
 
-## 04 / Trayectoria y evolución profesional
+Actualmente, enfoco mi desarrollo profesional en automatización de procesos, integración de sistemas y aplicaciones de inteligencia artificial orientadas a operaciones empresariales.
 
-### 15+ años de experiencia
-
-En producción y postproducción audiovisual, gestión de proyectos y coordinación de equipos internacionales.
-
-Actualmente, oriento mi desarrollo profesional hacia la automatización de procesos, la integración de sistemas y la aplicación de inteligencia artificial en operaciones empresariales.
-
-**Formación actual**
-
-Diplomatura en Inteligencia Artificial — Coderhouse.
+**Formación en curso:** Diplomatura en Inteligencia Artificial — Coderhouse.
 
 ---
 
@@ -121,6 +87,6 @@ Diplomatura en Inteligencia Artificial — Coderhouse.
 
 **Personas. Procesos. Tecnología.**
 
-[Conectemos en LinkedIn ↗](https://www.linkedin.com/in/epedauga/)
+[Contacto profesional en LinkedIn](https://www.linkedin.com/in/epedauga/)
 
 </div>
