@@ -73,7 +73,6 @@ Proyectos académicos de automatización, arquitectura e integración de sistema
   <source media="(prefers-color-scheme: dark)" srcset="assets/v20/social-linkedin-dark-desktop.svg">
   <img src="assets/v20/social-linkedin-light-desktop.svg" height="64" alt="LinkedIn: perfil profesional">
 </picture></a>
-  &nbsp;
   <a href="https://github.com/epedauga?tab=repositories" title="Explorar repositorios"><picture>
   <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/v20/social-github-dark-mobile.svg">
   <source media="(max-width: 650px)" srcset="assets/v20/social-github-light-mobile.svg">
