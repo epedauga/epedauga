@@ -1,4 +1,4 @@
-<!-- C03 | Perfil profesional Edgar Pedauga -->
+<!-- C03 | Perfil profesional Edgar Pedauga | V19 | Noir / Lavanda -->
 
 <picture>
   <source media="(max-width: 650px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-mobile.svg">
