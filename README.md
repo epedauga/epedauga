@@ -71,7 +71,7 @@ Combino mi experiencia en gestión de proyectos y coordinación de equipos creat
 </a>
 
 **Lint** — Propuesta académica de un asistente de IA para entrevistas profesionales basado en el método STAR y feedback estructurado. Diseño conceptual, sin integración operativa de un modelo de lenguaje.
-
+<!--
 <a href="https://github.com/epedauga/blog_de_viajes" title="Abrir el repositorio Blog de viajes">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/blog-dark-mobile.svg">
@@ -81,7 +81,7 @@ Combino mi experiencia en gestión de proyectos y coordinación de equipos creat
 </picture>
 </a>
 
-**Blog de viajes** — Proyecto formativo de desarrollo web con Python y Django.
+**Blog de viajes** — Proyecto formativo de desarrollo web con Python y Django. -->
 
 ---
 
