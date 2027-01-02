@@ -48,7 +48,7 @@ Combino mi experiencia en gestión de proyectos y coordinación de equipos creat
 
 ### Otros proyectos
 
-<sub>DESARROLLO WEB · NIVEL INICIAL</sub>
+<sub>PROYECTOS COMPLEMENTARIOS · DESARROLLO WEB E IA</sub>
 
 <a href="https://github.com/epedauga/hybrid-habits" title="Abrir el repositorio Hybrid Habits">
 <picture>
@@ -59,6 +59,19 @@ Combino mi experiencia en gestión de proyectos y coordinación de equipos creat
 </picture>
 </a>
 
+**Hybrid Habits** — Prototipo web mobile-first de organización de rutinas personales, con HTML, CSS y JavaScript. En evolución.
+
+<a href="https://github.com/epedauga/Lint" title="Abrir el repositorio Lint">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/lint-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/lint-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lint-dark-desktop.svg">
+  <img src="assets/lint-light-desktop.svg" width="100%" alt="Lint. Diseño conceptual de un asistente de IA para entrevistas profesionales mediante el método STAR. Abrir repositorio.">
+</picture>
+</a>
+
+**Lint** — Propuesta académica de un asistente de IA para entrevistas profesionales basado en el método STAR y feedback estructurado. Diseño conceptual, sin integración operativa de un modelo de lenguaje.
+
 <a href="https://github.com/epedauga/blog_de_viajes" title="Abrir el repositorio Blog de viajes">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/blog-dark-mobile.svg">
@@ -67,6 +80,9 @@ Combino mi experiencia en gestión de proyectos y coordinación de equipos creat
   <img src="assets/blog-light-desktop.svg" width="100%" alt="Blog de viajes. Proyecto formativo de desarrollo web con Python y Django. Abrir repositorio.">
 </picture>
 </a>
+
+**Blog de viajes** — Proyecto formativo de desarrollo web con Python y Django.
+
 ---
 
 ## Herramientas y experiencia
@@ -76,32 +92,32 @@ Las herramientas están agrupadas por **contexto de uso**, no por un nivel de do
 **01 / Automatización e IA**  
 <sub>APLICACIÓN EN PROYECTOS ACADÉMICOS</sub>
 
-![n8n](https://img.shields.io/badge/n8n-20292C?style=flat-square&logo=n8n&logoColor=00D9FF)
-![Cohere](https://img.shields.io/badge/Cohere-20292C?style=flat-square&logo=cohere&logoColor=00D9FF)
-![Groq](https://img.shields.io/badge/Groq-20292C?style=flat-square&logoColor=00D9FF)
-![Airtable](https://img.shields.io/badge/Airtable-20292C?style=flat-square&logo=airtable&logoColor=00D9FF)
+![n8n](https://img.shields.io/badge/n8n-181818?style=flat-square&logo=n8n&logoColor=22D3EE)
+![Cohere](https://img.shields.io/badge/Cohere-181818?style=flat-square&logo=cohere&logoColor=22D3EE)
+![Groq](https://img.shields.io/badge/Groq-181818?style=flat-square&logoColor=22D3EE)
+![Airtable](https://img.shields.io/badge/Airtable-181818?style=flat-square&logo=airtable&logoColor=22D3EE)
 
 **02 / Operaciones y coordinación**  
 <sub>EXPERIENCIA PROFESIONAL</sub>
 
-![Asana](https://img.shields.io/badge/Asana-27272A?style=flat-square&logo=asana&logoColor=F06A6A)
-![Gestión de proyectos](https://img.shields.io/badge/Gesti%C3%B3n_de_proyectos-27272A?style=flat-square)
-![Creative Operations](https://img.shields.io/badge/Creative_Operations-27272A?style=flat-square)
+![Asana](https://img.shields.io/badge/Asana-181818?style=flat-square&logo=asana&logoColor=22D3EE)
+![Gestión de proyectos](https://img.shields.io/badge/Gesti%C3%B3n_de_proyectos-181818?style=flat-square)
+![Creative Operations](https://img.shields.io/badge/Creative_Operations-181818?style=flat-square)
 
 **03 / Desarrollo web**  
 <sub>NIVEL INICIAL · FORMACIÓN Y PRÁCTICA</sub>
 
-![Python](https://img.shields.io/badge/Python-303439?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-303439?style=flat-square&logo=django&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-303439?style=flat-square&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-303439?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-303439?style=flat-square&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-181818?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-181818?style=flat-square&logo=django&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=flat-square&logo=javascript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-181818?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-181818?style=flat-square&logo=css3&logoColor=white)
 
 **04 / Documentación y colaboración**  
 <sub>HERRAMIENTAS COMPLEMENTARIAS</sub>
 
-![Notion](https://img.shields.io/badge/Notion-303439?style=flat-square&logo=notion&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-303439?style=flat-square&logo=github&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-181818?style=flat-square&logo=notion&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181818?style=flat-square&logo=github&logoColor=white)
 
 ---
 
